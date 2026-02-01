@@ -1,0 +1,13 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+#canvas
+{
+    border: 2px solid black;
+    width: 800px;
+    height: 500px;
+    background:white;
+    cursor: crosshair;
+}
